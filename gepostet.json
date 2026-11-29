@@ -3,6 +3,7 @@
   "gepostet": [
     {"id": "S02_Pflege", "datum": "2026-11-27", "instagram": true, "tiktok": true},
     {"id": "S01_Gastro", "datum": "2026-11-28", "lauf": "mittag", "tiktok": true, "instagram": true},
-    {"id": "S03_Reinigung", "datum": "2026-11-28", "lauf": "abend", "tiktok": true, "instagram": true}
+    {"id": "S03_Reinigung", "datum": "2026-11-28", "lauf": "abend", "tiktok": true, "instagram": true},
+    {"id": "S04_Werkstatt", "datum": "2026-11-29", "lauf": "mittag", "tiktok": true, "instagram": true}
   ]
 }
