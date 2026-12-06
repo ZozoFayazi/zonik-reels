@@ -9,6 +9,7 @@
     {"id": "S06_Physio", "datum": "2026-12-01", "lauf": "mittag", "instagram": true},
     {"id": "S07_Umzug", "datum": "2026-12-02", "lauf": "mittag", "instagram": true},
     {"id": "S08_Entruempelung", "datum": "2026-12-03", "lauf": "mittag", "instagram": true},
-    {"id": "S09_Hausmeister", "datum": "2026-12-05", "lauf": "mittag", "instagram": true}
+    {"id": "S09_Hausmeister", "datum": "2026-12-05", "lauf": "mittag", "instagram": true},
+    {"id": "S10_GaLaBau", "datum": "2026-12-06", "lauf": "mittag", "instagram": true}
   ]
 }
