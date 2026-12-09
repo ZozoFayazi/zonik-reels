@@ -13,6 +13,7 @@
     {"id": "S10_GaLaBau", "datum": "2026-12-06", "lauf": "mittag", "instagram": true},
     {"id": "S11_Sanitaer", "datum": "2026-12-07", "lauf": "mittag", "instagram": true},
     {"id": "S12_Elektriker", "datum": "2026-12-08", "lauf": "mittag", "instagram": true},
-    {"id": "S13_Kurier", "datum": "2026-12-09", "lauf": "mittag", "instagram": true}
+    {"id": "S13_Kurier", "datum": "2026-12-09", "lauf": "mittag", "instagram": true},
+    {"id": "S06_Physio", "datum": "2026-12-09", "lauf": "mittag", "tiktok": true}
   ]
 }
