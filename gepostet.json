@@ -16,6 +16,7 @@
     {"id": "S13_Kurier", "datum": "2026-12-09", "lauf": "mittag", "instagram": true},
     {"id": "S06_Physio", "datum": "2026-12-09", "lauf": "mittag", "tiktok": true},
     {"id": "S14_Autoaufbereitung", "datum": "2026-12-10", "lauf": "mittag", "instagram": true},
-    {"id": "S15_Abschleppdienst", "datum": "2026-12-11", "lauf": "mittag", "instagram": true}
+    {"id": "S15_Abschleppdienst", "datum": "2026-12-11", "lauf": "mittag", "instagram": true},
+    {"id": "S16_Fahrschule", "datum": "2026-12-12", "lauf": "mittag", "instagram": true}
   ]
 }
