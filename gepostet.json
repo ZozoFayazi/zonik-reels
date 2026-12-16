@@ -20,6 +20,7 @@
     {"id": "S16_Fahrschule", "datum": "2026-12-12", "lauf": "mittag", "instagram": true},
     {"id": "S17_Taxi", "datum": "2026-12-13", "lauf": "mittag", "instagram": true},
     {"id": "S18_Barbershop", "datum": "2026-12-14", "lauf": "mittag", "instagram": true},
-    {"id": "S19_Nails_Lashes", "datum": "2026-12-15", "lauf": "mittag", "instagram": true}
+    {"id": "S19_Nails_Lashes", "datum": "2026-12-15", "lauf": "mittag", "instagram": true},
+    {"id": "S20_PersonalTrainer", "datum": "2026-12-16", "lauf": "mittag", "instagram": true}
   ]
 }
