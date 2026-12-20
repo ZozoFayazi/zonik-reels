@@ -23,6 +23,7 @@
     {"id": "S19_Nails_Lashes", "datum": "2026-12-15", "lauf": "mittag", "instagram": true},
     {"id": "S20_PersonalTrainer", "datum": "2026-12-16", "lauf": "mittag", "instagram": true},
     {"id": "S21_Foodtruck", "datum": "2026-12-17", "lauf": "abend", "instagram": true},
-    {"id": "S22_Cafe_BubbleTea", "datum": "2026-12-20", "lauf": "mittag", "instagram": true}
+    {"id": "S22_Cafe_BubbleTea", "datum": "2026-12-20", "lauf": "mittag", "instagram": true},
+    {"id": "S23_Fotograf", "datum": "2026-12-20", "lauf": "abend", "instagram": true}
   ]
 }
