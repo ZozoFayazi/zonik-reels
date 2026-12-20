@@ -1,147 +1,28 @@
 {
   "hinweis": "Welche Reels schon auf Instagram und TikTok (@zonik.solutions) gepostet sind. Die tägliche Posting-Aufgabe trägt hier nach jedem Post ein.",
   "gepostet": [
-    {
-      "id": "S02_Pflege",
-      "datum": "2026-11-27",
-      "instagram": true,
-      "tiktok": true
-    },
-    {
-      "id": "S01_Gastro",
-      "datum": "2026-11-28",
-      "lauf": "mittag",
-      "tiktok": true,
-      "instagram": true
-    },
-    {
-      "id": "S03_Reinigung",
-      "datum": "2026-11-28",
-      "lauf": "abend",
-      "tiktok": true,
-      "instagram": true
-    },
-    {
-      "id": "S04_Werkstatt",
-      "datum": "2026-11-29",
-      "lauf": "mittag",
-      "tiktok": true,
-      "instagram": true
-    },
-    {
-      "id": "S05_Friseur",
-      "datum": "2026-11-30",
-      "lauf": "mittag",
-      "tiktok": true,
-      "instagram": true
-    },
-    {
-      "id": "S06_Physio",
-      "datum": "2026-12-01",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S07_Umzug",
-      "datum": "2026-12-02",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S08_Entruempelung",
-      "datum": "2026-12-03",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S09_Hausmeister",
-      "datum": "2026-12-05",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S10_GaLaBau",
-      "datum": "2026-12-06",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S11_Sanitaer",
-      "datum": "2026-12-07",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S12_Elektriker",
-      "datum": "2026-12-08",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S13_Kurier",
-      "datum": "2026-12-09",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S06_Physio",
-      "datum": "2026-12-09",
-      "lauf": "mittag",
-      "tiktok": true
-    },
-    {
-      "id": "S14_Autoaufbereitung",
-      "datum": "2026-12-10",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S15_Abschleppdienst",
-      "datum": "2026-12-11",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S16_Fahrschule",
-      "datum": "2026-12-12",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S17_Taxi",
-      "datum": "2026-12-13",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S18_Barbershop",
-      "datum": "2026-12-14",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S19_Nails_Lashes",
-      "datum": "2026-12-15",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S20_PersonalTrainer",
-      "datum": "2026-12-16",
-      "lauf": "mittag",
-      "instagram": true
-    },
-    {
-      "id": "S21_Foodtruck",
-      "datum": "2026-12-17",
-      "lauf": "abend",
-      "instagram": true
-    },
-    {
-      "id": "S22_Cafe_BubbleTea",
-      "datum": "2026-12-20",
-      "lauf": "mittag",
-      "instagram": true
-    }
+    {"id": "S02_Pflege", "datum": "2026-11-27", "instagram": true, "tiktok": true},
+    {"id": "S01_Gastro", "datum": "2026-11-28", "lauf": "mittag", "tiktok": true, "instagram": true},
+    {"id": "S03_Reinigung", "datum": "2026-11-28", "lauf": "abend", "tiktok": true, "instagram": true},
+    {"id": "S04_Werkstatt", "datum": "2026-11-29", "lauf": "mittag", "tiktok": true, "instagram": true},
+    {"id": "S05_Friseur", "datum": "2026-11-30", "lauf": "mittag", "tiktok": true, "instagram": true},
+    {"id": "S06_Physio", "datum": "2026-12-01", "lauf": "mittag", "instagram": true},
+    {"id": "S07_Umzug", "datum": "2026-12-02", "lauf": "mittag", "instagram": true},
+    {"id": "S08_Entruempelung", "datum": "2026-12-03", "lauf": "mittag", "instagram": true},
+    {"id": "S09_Hausmeister", "datum": "2026-12-05", "lauf": "mittag", "instagram": true},
+    {"id": "S10_GaLaBau", "datum": "2026-12-06", "lauf": "mittag", "instagram": true},
+    {"id": "S11_Sanitaer", "datum": "2026-12-07", "lauf": "mittag", "instagram": true},
+    {"id": "S12_Elektriker", "datum": "2026-12-08", "lauf": "mittag", "instagram": true},
+    {"id": "S13_Kurier", "datum": "2026-12-09", "lauf": "mittag", "instagram": true},
+    {"id": "S06_Physio", "datum": "2026-12-09", "lauf": "mittag", "tiktok": true},
+    {"id": "S14_Autoaufbereitung", "datum": "2026-12-10", "lauf": "mittag", "instagram": true},
+    {"id": "S15_Abschleppdienst", "datum": "2026-12-11", "lauf": "mittag", "instagram": true},
+    {"id": "S16_Fahrschule", "datum": "2026-12-12", "lauf": "mittag", "instagram": true},
+    {"id": "S17_Taxi", "datum": "2026-12-13", "lauf": "mittag", "instagram": true},
+    {"id": "S18_Barbershop", "datum": "2026-12-14", "lauf": "mittag", "instagram": true},
+    {"id": "S19_Nails_Lashes", "datum": "2026-12-15", "lauf": "mittag", "instagram": true},
+    {"id": "S20_PersonalTrainer", "datum": "2026-12-16", "lauf": "mittag", "instagram": true},
+    {"id": "S21_Foodtruck", "datum": "2026-12-17", "lauf": "abend", "instagram": true},
+    {"id": "S22_Cafe_BubbleTea", "datum": "2026-12-20", "lauf": "mittag", "instagram": true}
   ]
 }
