@@ -26,6 +26,7 @@
     {"id": "S22_Cafe_BubbleTea", "datum": "2026-12-20", "lauf": "mittag", "instagram": true},
     {"id": "S23_Fotograf", "datum": "2026-12-20", "lauf": "abend", "instagram": true},
     {"id": "S24_Versicherungsmakler", "datum": "2026-12-21", "lauf": "mittag", "instagram": true},
-    {"id": "S25_Immobilien", "datum": "2026-12-21", "lauf": "abend", "instagram": true}
+    {"id": "S25_Immobilien", "datum": "2026-12-21", "lauf": "abend", "instagram": true},
+    {"id": "S26_Coaching", "datum": "2026-12-22", "lauf": "mittag", "instagram": true}
   ]
 }
