@@ -1,0 +1,26 @@
+{
+  "entwuerfe": [
+    {
+      "id": "S30_Fitnessstudio",
+      "datum": "2026-12-22",
+      "branche": "Fitnessstudios",
+      "hook": "Fitnessstudio-Inhaber, aufgepasst! Im Januar sucht jeder ein Studio in der Nähe.",
+      "dauer": 25.0,
+      "audio": "entwuerfe/audio/v5_fitness.b64",
+      "caption": "Website für Fitnessstudios – 0 € Startkosten.*\n\nIm Januar sucht jeder ein Fitnessstudio in der Nähe. Wird deins gefunden? Probetraining online buchen, Kurse und Tarife auf einen Blick – optimiert für Google und KI-Suchen.\n\n👉 Kostenlos anfragen: zonik-solutions.de\n\n*danach ab 49 €/Monat, monatlich kündbar. Beispiel-Website, fiktiver Betrieb. KI-unterstützt erstellt.\n\n#fitnessstudio #fitnessstudioinhaber #gymowner #fitnessbusiness #fitnesshamburg",
+      "status": "fertig_wartet_auf_upload",
+      "hinweis": "Video fertig, aber Upload nach spots/ nicht möglich (kein Schreibzugriff dieser Sitzung). Anlass Januar: bis spätestens 02.01.2027 posten."
+    },
+    {
+      "id": "S31_Dachdecker",
+      "datum": "2026-12-22",
+      "branche": "Dachdecker",
+      "hook": "Dachdecker, aufgepasst! Nach dem Sturm googeln alle sofort.",
+      "dauer": 24.33,
+      "audio": "entwuerfe/audio/v6_dach.b64",
+      "caption": "Website für Dachdecker – 0 € Startkosten.*\n\nNach jedem Sturm suchen Hausbesitzer sofort einen Dachdecker in der Nähe. Schaden per Foto melden, Rückruf anfragen – optimiert für Google und KI-Suchen.\n\n👉 Kostenlos anfragen: zonik-solutions.de\n\n*danach ab 49 €/Monat, monatlich kündbar. Beispiel-Website, fiktiver Betrieb. KI-unterstützt erstellt.\n\n#dachdecker #dachdeckermeister #dachdeckerhandwerk #dachdeckerbetrieb #handwerkhamburg",
+      "status": "fertig_wartet_auf_upload",
+      "hinweis": "Video fertig, Upload nach spots/ ausstehend."
+    }
+  ]
+}
