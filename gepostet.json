@@ -31,6 +31,7 @@
     {"id": "S27_Nachhilfe", "datum": "2026-12-22", "lauf": "abend", "instagram": true},
     {"id": "S28_Autofolierer", "datum": "2026-12-24", "lauf": "abend", "instagram": true},
     {"id": "S29_Beauty", "datum": "2026-12-25", "lauf": "mittag", "instagram": true},
-    {"id": "W01_Hauptspot", "datum": "2026-12-25", "lauf": "abend", "instagram": true}
+    {"id": "W01_Hauptspot", "datum": "2026-12-25", "lauf": "abend", "instagram": true},
+    {"id": "W06_Gratis_Entwurf", "datum": "2026-12-26", "lauf": "mittag", "instagram": true}
   ]
 }
