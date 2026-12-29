@@ -37,6 +37,7 @@
     {"id": "W08_Gruender_Keine_Website", "datum": "2026-12-27", "lauf": "mittag", "instagram": true},
     {"id": "W01_Hauptspot", "datum": "2026-12-28", "lauf": "mittag", "tiktok": true},
     {"id": "W06_Gratis_Entwurf", "datum": "2026-12-28", "lauf": "abend", "tiktok": true},
-    {"id": "W07_Gruender_Glueckwunsch", "datum": "2026-12-29", "lauf": "mittag", "tiktok": true, "instagram": false}
+    {"id": "W07_Gruender_Glueckwunsch", "datum": "2026-12-29", "lauf": "mittag", "tiktok": true, "instagram": false},
+    {"id": "W08_Gruender_Keine_Website", "datum": "2026-12-29", "lauf": "abend", "tiktok": true, "instagram": false}
   ]
 }
